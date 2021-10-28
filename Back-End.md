@@ -1,9 +1,23 @@
-# Back-End Outside Resources
+# Back-End
+## Model Design
+### User
+Use Devise for authentication, should do a before action to make sure user is authenticated from application controller
+* [Wiki](https://rubydoc.info/github/heartcombo/devise/)
+* [Github](https://github.com/heartcombo/devise#getting-started)
 
-## Autocomplete
+### Task
+* Three task views: index to hold partials, list view, calendar view
+* Partials are indicated by a “_” in front of the file name, render like shown in the picture
+* Don’t worry about model associations for now, should be easy to add later
+
+### Tag
+TODO
+
+## Outside Resources
+### Autocomplete
 https://github.com/twitter/typeahead.js/
 
-## Calendar
+### Calendar
 Calendar Integration with Google Calendar
 https://github.com/icalendar/icalendar to parse calendar ics file and extract events
 https://landonmarder.com/posts/2014/06/04/google-cal-rails/ Adding an event into Google Calendar
