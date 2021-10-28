@@ -1,11 +1,4 @@
-# Back-End
-## Model Design
-
-Rails Models
-User
-Group
-Task
-Tag?
+# Back-End Outside Resources
 
 ## Autocomplete
 https://github.com/twitter/typeahead.js/
