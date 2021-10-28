@@ -5,6 +5,8 @@ Use Devise for authentication, should do a before action to make sure user is au
 * [Wiki](https://rubydoc.info/github/heartcombo/devise/)
 * [Github](https://github.com/heartcombo/devise#getting-started)
 
+> Need to change root to: to the home after we make the task model. Also, note that by default after log in/registration it redirects to root, but [this can be overridden.](https://github.com/heartcombo/devise#getting-started)
+
 ### Task
 * Three task views: index to hold partials, list view, calendar view
 * Partials are indicated by a “_” in front of the file name, render like shown in the picture
