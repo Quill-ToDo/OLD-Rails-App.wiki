@@ -17,17 +17,19 @@ Use Devise for authentication, should do a before action to make sure user is au
 
 ### Task
 
-| Column | Type | Implemented? |
-|-|-|-|
-| title | string | ✔ |
-| description | text | ✔ |
-| start | datetime | ✔ |
-| due | datetime | ✔ |
-| user | primary_key | |
-| subtasks | primary_key | |
-| tags | primary_key | |
-| repeat | boolean | |
-| repeat_pattern | string | |
+| Column | Type | Required? | Implemented? |
+|-|-|-|-|
+| title | string | ⭐ | ✔ |
+| description | text | | ✔ |
+| start | datetime | | ✔ |
+| due | datetime | ⭐ | ✔ |
+| user | primary_key | ⭐ | |
+| subtasks | primary_key | | |
+| tags | primary_key | | |
+| repeat | boolean | | |
+| repeat_pattern | string | | |
+
+All tasks have a title, due date, and user, with other optional values.
 
 * Three task views: index to hold partials, list view, calendar view
 * Partials are indicated by a “_” in front of the file name, render like shown in the picture
