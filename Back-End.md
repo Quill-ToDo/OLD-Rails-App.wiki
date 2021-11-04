@@ -38,6 +38,34 @@ All tasks have a title, due date, and user, with other optional values.
 ### Tag
 TODO
 
+## Testing
+We use Capybara for testing and the Selenium webdriver for tests using Javascript. To specify that a test uses JS, include `js: true` as seen in the example:
+
+```Ruby
+it "should list the article titles on the index", js: true do
+  @articles.each do |article|
+    page.should have_link(article.title)
+  end
+end
+```
+
+To specify that a collection of tests use Js: 
+Create a describe block that contains the examples that need JavaScript. Add a before-all block like this:
+
+```Ruby
+before(:all) do
+  Capybara.current_driver = :selenium
+end
+```
+Put your examples after the before block.
+Add an after-all block like this:
+
+```Ruby
+after(:all) do
+  Capybara.use_default_driver
+end
+```
+
 ## Outside Resources
 ### Autocomplete
 https://github.com/twitter/typeahead.js/
@@ -52,3 +80,4 @@ APIs to add calendar functionality:
 * iCalendar
 * jQuery UI
 * Webix
+
